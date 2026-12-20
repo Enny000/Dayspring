@@ -31,15 +31,19 @@ body {
 }
 
 .site-header {
-  position: relative;
-  z-index: 1;
+  position: sticky;
+  top: 0;
+  z-index: 20;
   display: flex;
   min-height: 76px;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
   padding: 0.55rem max(1.25rem, calc((100vw - 1180px) / 2));
-  background: var(--surface);
+  border-bottom: 1px solid rgba(232, 238, 227, 0.75);
+  background: rgba(255, 255, 255, 0.72);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
   box-shadow: 0 2px 18px rgba(27, 94, 32, 0.07);
 }
 
